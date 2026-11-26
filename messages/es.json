@@ -296,7 +296,7 @@
     },
     {
       "pergunta": "¿Se almacenan los datos que analizo?",
-      "resposta": "Sí. Cada análisis realizado alimenta el corpus público del Observatório y queda disponible en la Biblioteca de Investigación para otros investigadores. No recolectamos datos personales de los usuarios de la herramienta — solo los metadatos públicos de los videos y canales de YouTube analizados, obtenidos vía la API oficial."
+      "resposta": "Sí. Cada análisis realizado alimenta el corpus público del Observatório y queda disponible en la Biblioteca de Investigación para otros investigadores. Quien la usa sin cuenta no deja ningún dato personal; quien crea una cuenta proporciona solo su correo, usado únicamente para entrar, que nunca aparece en el corpus. De los análisis, solo se guardan datos públicos de YouTube obtenidos vía la API oficial."
     },
     {
       "pergunta": "¿La herramienta tiene costo?",
@@ -305,7 +305,7 @@
   ],
   "Privacidade": [
     "Raio-X da Classe Creator opera exclusivamente con **datos públicos** obtenidos vía YouTube Data API v3 (metadatos de videos, canales y comentarios públicamente accesibles).",
-    "**Sobre los usuarios de la herramienta:** no recolectamos nombre, correo, IP ni ningún dato personal. La verificación es procesada por Cloudflare Turnstile y sirve solo para proteger la infraestructura contra uso automatizado.",
+    "**Sobre los usuarios de la herramienta:** quien la usa sin cuenta no deja nombre, correo, IP ni ningún otro dato personal. Quien crea una cuenta proporciona solo su correo, usado únicamente para entrar, que nunca aparece en el sitio, en el corpus ni en los datos exportados (detalles en la página de Privacidad). La verificación es procesada por Cloudflare Turnstile y sirve solo para proteger la infraestructura contra uso automatizado.",
     "**Sobre los datos analizados:** las clasificaciones generadas alimentan un corpus público de investigación. Los comentarios analizados por el módulo Voz de la Base son procesados por la API de Anthropic con fines de análisis cualitativo y no se almacenan fuera del Supabase del Observatório.",
     "**Base legal (LGPD brasileña):** el tratamiento de datos públicos con fines de investigación académica está amparado por el Art. 7, IV (estudios por órgano de investigación) y Art. 7, IX (interés legítimo) de la Ley 13.709/2018."
   ],
@@ -860,12 +860,12 @@
   },
   "Voz": {
     "subtitulo": "Lo que dicen los comentarios — y lo que revelan sobre la relación con el canal",
-    "intro": "Este módulo analiza cualitativamente los **100 principales comentarios** de un video según **6 dimensiones sociológicas**, calcula el **Índice de Presión Productiva** (operación del *público-patrón*) e identifica **contradicciones estructurales** entre lo que el canal entrega y lo que el público pide. Análisis vía Claude Sonnet 4.6.",
+    "intro": "Este módulo analiza cualitativamente los **100 principales comentarios** de un video según **6 dimensiones sociológicas**, calcula el **Índice de Presión Productiva** (operación del *público-patrón*) e identifica **contradicciones estructurales** entre lo que el canal entrega y lo que el público pide. Análisis vía Claude Sonnet 5.5 (hasta el 16/11/2026, Sonnet 4.6).",
     "eticaTitulo": "Notas éticas y metodológicas (importante)",
     "etica": [
       "**Sobre la muestra.** YouTube ordena los comentarios por *relevancia* (likes + recencia). Es un recorte editorial de la plataforma, no una muestra estadística. Las conclusiones valen para *lo que la plataforma decidió hacer visible* — no para el universo total de comentarios.",
       "**Sobre los comentaristas.** Los comentarios públicos de YouTube son públicos por definición, pero eso no exime del cuidado ético. La herramienta analiza **patrones colectivos**, no individuos. No uses el resultado para exponer, avergonzar o perseguir a comentaristas específicos. La investigación académica que cite comentarios nominalmente debe seguir las directrices de ética en investigación aplicables (en Brasil, CEP/CONEP).",
-      "**Sobre el modelo.** Claude Sonnet 4.6 es capaz, pero puede equivocarse con ironía, sarcasmo regional o referencias de nicho. Trata los resultados como **lectura analítica asistida**, no como verdad absoluta."
+      "**Sobre el modelo.** Claude Sonnet es capaz, pero puede equivocarse con ironía, sarcasmo regional o referencias de nicho. Trata los resultados como **lectura analítica asistida**, no como verdad absoluta."
     ],
     "rotuloUrl": "URL del video a analizar",
     "placeholder": "https://www.youtube.com/watch?v=...",

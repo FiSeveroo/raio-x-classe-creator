@@ -110,3 +110,9 @@ Pedido do Filipe. Cada comentário mostra o número que o Sonnet recebeu (#1 a #
 ## Contas, projetos e Sobre "Limites e dependências" (17/nov/2026)
 
 Textos novos escritos pelo Claude a partir da sabatina com o Filipe (PT em "você"; EN e ES traduzidos — revisar): namespaces `Limite`, `Entrar`, `Conta`, `Projetos`, `PaginaPrivacidade`, chaves novas em `Nav` e `Termometro` (abas Uso e Contas), e a seção 04 do Sobre (`Sobre.limites*`, `Sobre.dependencias`). A lista de dependências foi conferida no código em 17/nov/2026 (fontes locais; navegador só carrega o próprio site, o Turnstile nas páginas com verificação e o Web Analytics no próprio domínio). Ao trocar de serviço, atualizar `Sobre.dependencias` e `PaginaPrivacidade.onde`.
+
+## Textos desatualizados apontados pela fonte técnica do artigo (26/nov/2026)
+
+Correções pedidas pelo Filipe (EN e ES traduzidos pelo Claude, para revisar):
+- Voz, `intro`: "Claude Sonnet 4.6" passou a "Claude Sonnet 5.5 (até 16/11/2026, Sonnet 4.6)". Em EN e ES, "Sobre o modelo" ficou sem o número da versão, como já estava em PT.
+- Home, FAQ do corpus e bloco Privacidade: diziam que o site não coleta e-mail de ninguém, o que ficou falso com as contas. Agora dizem que quem usa sem conta não deixa dado pessoal e que quem tem conta fornece só o e-mail, usado só para entrar e fora do corpus, o que bate com `PaginaPrivacidade`.

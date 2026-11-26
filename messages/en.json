@@ -296,7 +296,7 @@
     },
     {
       "pergunta": "Is the data I analyze stored?",
-      "resposta": "Yes. Every analysis performed feeds the Observatório's public corpus and becomes available in the Research Library for other researchers. We do not collect personal data from tool users — only the public metadata of the YouTube videos and channels analyzed, obtained via the official API."
+      "resposta": "Yes. Every analysis performed feeds the Observatório's public corpus and becomes available in the Research Library for other researchers. People using it without an account leave no personal data; people who create an account provide only their email, used solely to sign in, which never appears in the corpus. From the analyses, only public YouTube data obtained via the official API is stored."
     },
     {
       "pergunta": "Does the tool have a cost?",
@@ -305,7 +305,7 @@
   ],
   "Privacidade": [
     "Raio-X da Classe Creator operates exclusively with **public data** obtained via YouTube Data API v3 (metadata of publicly accessible videos, channels, and comments).",
-    "**About tool users:** we do not collect name, email, IP, or any personal data. The verification is processed by Cloudflare Turnstile and serves only to protect the infrastructure against automated use.",
+    "**About tool users:** people using it without an account leave no name, email, IP or any other personal data. People who create an account provide only their email, used solely to sign in, which never appears on the site, in the corpus or in exported data (details on the Privacy page). The verification is processed by Cloudflare Turnstile and serves only to protect the infrastructure against automated use.",
     "**About the analyzed data:** the generated classifications feed a public research corpus. Comments analyzed by the Voice of the Base module are processed by Anthropic's API for qualitative analysis purposes and are not stored outside the Observatório's Supabase.",
     "**Legal basis (Brazilian LGPD / GDPR):** the processing of public data for academic research purposes is covered by Art. 7, IV (studies by research bodies) and Art. 7, IX (legitimate interest) of Law 13.709/2018 (LGPD), analogous to Art. 6(1)(e)/(f) of the GDPR."
   ],
@@ -860,12 +860,12 @@
   },
   "Voz": {
     "subtitulo": "What comments say — and what they reveal about the relationship with the channel",
-    "intro": "This module qualitatively analyzes the **top 100 comments** of a video along **6 sociological dimensions**, calculates the **Productive Pressure Index** (the operation of the *audience-as-boss*) and identifies **structural contradictions** between what the channel delivers and what the audience demands. Analysis via Claude Sonnet 4.6.",
+    "intro": "This module qualitatively analyzes the **top 100 comments** of a video along **6 sociological dimensions**, calculates the **Productive Pressure Index** (the operation of the *audience-as-boss*) and identifies **structural contradictions** between what the channel delivers and what the audience demands. Analysis via Claude Sonnet 5.5 (until 16/11/2026, Sonnet 4.6).",
     "eticaTitulo": "Ethical and methodological notes (important)",
     "etica": [
       "**About the sample.** YouTube orders comments by *relevance* (likes + recency). This is an editorial cut by the platform, not a statistical sample. Conclusions apply to *what the platform decided to make visible* — not to the full universe of comments.",
       "**About the commenters.** Public YouTube comments are public by definition, but that does not waive ethical care. The tool analyzes **collective patterns**, not individuals. Do not use the result to expose, embarrass or harass specific commenters. Academic research quoting comments by name must follow the applicable research-ethics guidelines (in Brazil, CEP/CONEP).",
-      "**About the model.** Claude Sonnet 4.6 is capable, but it can miss irony, regional sarcasm or niche references. Treat the results as **assisted analytical reading**, not absolute truth."
+      "**About the model.** Claude Sonnet is capable, but it can miss irony, regional sarcasm or niche references. Treat the results as **assisted analytical reading**, not absolute truth."
     ],
     "rotuloUrl": "URL of the video to analyze",
     "placeholder": "https://www.youtube.com/watch?v=...",

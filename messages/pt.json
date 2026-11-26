@@ -296,7 +296,7 @@
     },
     {
       "pergunta": "Os dados que eu analiso são armazenados?",
-      "resposta": "Sim. Toda análise realizada alimenta o corpus público do Observatório, ficando disponível na Biblioteca de Pesquisa para outros pesquisadores. Não coletamos dados pessoais dos usuários da ferramenta — apenas os metadados públicos dos vídeos e canais do YouTube analisados, obtidos via API oficial."
+      "resposta": "Sim. Toda análise realizada alimenta o corpus público do Observatório, ficando disponível na Biblioteca de Pesquisa para outros pesquisadores. Quem usa sem conta não deixa nenhum dado pessoal; quem cria conta fornece só o e-mail, usado apenas para entrar, que nunca aparece no corpus. Das análises, entram apenas os dados públicos do YouTube obtidos via API oficial."
     },
     {
       "pergunta": "A ferramenta tem custo?",
@@ -305,7 +305,7 @@
   ],
   "Privacidade": [
     "O Raio-X da Classe Creator opera exclusivamente com **dados públicos** obtidos via YouTube Data API v3 (metadados de vídeos, canais e comentários publicamente acessíveis).",
-    "**Sobre os usuários da ferramenta:** não coletamos nome, e-mail, IP ou qualquer dado pessoal. A verificação anti-bot é processada pelo Cloudflare Turnstile e serve apenas para proteger a infraestrutura contra uso automatizado.",
+    "**Sobre os usuários da ferramenta:** quem usa sem conta não deixa nome, e-mail, IP nem qualquer outro dado pessoal. Quem cria conta fornece só o e-mail, usado apenas para entrar, que nunca aparece no site, no corpus nem nos dados exportados (detalhes na página de Privacidade). A verificação anti-bot é processada pelo Cloudflare Turnstile e serve apenas para proteger a infraestrutura contra uso automatizado.",
     "**Sobre os dados analisados:** as classificações geradas alimentam um corpus público de pesquisa. Comentários analisados pelo módulo Voz da Base são processados pela API da Anthropic para fins de análise qualitativa e não são armazenados fora do Supabase do Observatório.",
     "**Base legal (LGPD):** o tratamento de dados públicos para fins de pesquisa acadêmica está amparado pelo Art. 7º, IV (estudos por órgão de pesquisa) e Art. 7º, IX (legítimo interesse) da Lei 13.709/2018."
   ],
@@ -860,7 +860,7 @@
   },
   "Voz": {
     "subtitulo": "O que os comentários dizem — e o que revelam sobre a relação com o canal",
-    "intro": "Este módulo analisa qualitativamente os **100 principais comentários** de um vídeo segundo **6 dimensões sociológicas**, calcula o **Índice de Pressão Produtiva** (operação do *público-patrão*) e identifica **contradições estruturais** entre o que o canal entrega e o que o público pede. Análise via Claude Sonnet 4.6.",
+    "intro": "Este módulo analisa qualitativamente os **100 principais comentários** de um vídeo segundo **6 dimensões sociológicas**, calcula o **Índice de Pressão Produtiva** (operação do *público-patrão*) e identifica **contradições estruturais** entre o que o canal entrega e o que o público pede. Análise via Claude Sonnet 5.5 (até 16/11/2026, Sonnet 4.6).",
     "eticaTitulo": "Notas éticas e metodológicas (importante)",
     "etica": [
       "**Sobre a amostra.** O YouTube ordena comentários por *relevância* (likes + recência). Isso é um corte editorial da plataforma, não uma amostra estatística. As conclusões valem para *o que a plataforma decidiu tornar visível* — não para o universo total de comentários.",

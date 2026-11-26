@@ -59,7 +59,7 @@ A ferramenta tem **5 módulos de análise** + páginas institucionais:
 
 4. **Disputa de Narrativa** (`/disputa`) — Auditoria de tema
    - Input: palavra-chave (ex: "reforma trabalhista")
-   - Processo: busca YouTube, classifica os top ~30 resultados, compara com baseline do Termômetro
+   - Processo: busca YouTube, classifica os 50 primeiros resultados (`buscarNoYoutube`, `maxResultados = 50` em `src/lib/disputa/busca.ts`), compara com baseline do Termômetro
    - Output: quem ganhou visibilidade neste tema, quem ficou de fora (com chi-quadrado)
 
 5. **Voz da Base** (`/voz`) — Análise qualitativa de comentários
