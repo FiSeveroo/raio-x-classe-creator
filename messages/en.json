@@ -288,7 +288,7 @@
     },
     {
       "pergunta": "Can I use the results in my research?",
-      "resposta": "Yes. The tool was designed for academic use. We only ask that you cite the founding research and the tool as referenced above. The public corpus is exported weekly as CSV to the Observatório's open data repository."
+      "resposta": "Yes. The tool was designed for academic use. We only ask that you cite the founding research and the tool as referenced above. The complete public corpus is published every Monday as a GitHub release, in Parquet and CSV, under a CC BY 4.0 license."
     },
     {
       "pergunta": "What's the difference between this typology and YouTube categories?",

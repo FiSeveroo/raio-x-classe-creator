@@ -288,7 +288,7 @@
     },
     {
       "pergunta": "¿Puedo usar los resultados en mi investigación?",
-      "resposta": "Sí. La herramienta fue diseñada para uso académico. Solo pedimos que cites la investigación fundadora y la herramienta según las referencias de arriba. El corpus público se exporta semanalmente en CSV al repositorio de datos abiertos del Observatório."
+      "resposta": "Sí. La herramienta fue diseñada para uso académico. Solo pedimos que cites la investigación fundadora y la herramienta según las referencias de arriba. El corpus público completo se publica todos los lunes como release en GitHub, en Parquet y CSV, con licencia CC BY 4.0."
     },
     {
       "pergunta": "¿Cuál es la diferencia entre esta tipología y las categorías de YouTube?",

@@ -116,3 +116,4 @@ Textos novos escritos pelo Claude a partir da sabatina com o Filipe (PT em "voc�
 Correções pedidas pelo Filipe (EN e ES traduzidos pelo Claude, para revisar):
 - Voz, `intro`: "Claude Sonnet 4.6" passou a "Claude Sonnet 5.5 (até 16/11/2026, Sonnet 4.6)". Em EN e ES, "Sobre o modelo" ficou sem o número da versão, como já estava em PT.
 - Home, FAQ do corpus e bloco Privacidade: diziam que o site não coleta e-mail de ninguém, o que ficou falso com as contas. Agora dizem que quem usa sem conta não deixa dado pessoal e que quem tem conta fornece só o e-mail, usado só para entrar e fora do corpus, o que bate com `PaginaPrivacidade`.
+- Home, FAQ "Posso usar os resultados na minha pesquisa?": dizia que o corpus é exportado "em CSV no repositório de dados abertos"; agora diz que sai toda segunda-feira como release no GitHub, em Parquet e CSV, com licença CC BY 4.0 (mesma informação de `Termometro.exportarPublico`).
